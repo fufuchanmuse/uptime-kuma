@@ -4,3 +4,4 @@ CMD ["sh", "-c", "mkdir -p /app/data/upload /app/data/screenshots && chmod -R 77
 
 
 
+USER node
