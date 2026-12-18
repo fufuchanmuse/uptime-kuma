@@ -1,7 +1,7 @@
 FROM louislam/uptime-kuma:1
 WORKDIR /app
-CMD ["sh", "-c", "mkdir -p /app/data/upload /app/data/screenshots && chmod -R 777 /app/data && exec node server/server.js"]
-
-
-
-USER node
+RUN mkdir -p /app/data/upload /app/data/screenshots && chmod -R 777 /app/data
+EXPOSE 3001
+HEALTHCHECK NONE
+ENTRYPOINT []
+CMD ["sh", "-c", "mkdir -p /app/data/upload /app/data/screenshots 2>/dev/null; exec node server/server.js --port=${PORT:-3001} --host=0.0.0.0"]
