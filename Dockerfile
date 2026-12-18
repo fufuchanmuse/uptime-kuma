@@ -1,4 +1,4 @@
-FROM louislam/uptime-kuma:1
+FROM louislam/uptime-kuma:2
 WORKDIR /app
 RUN mkdir -p /app/data/upload /app/data/screenshots && chmod -R 777 /app/data
 EXPOSE 3001
